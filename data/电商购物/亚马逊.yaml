@@ -3,3 +3,6 @@ basic:
   cellPhone:
     - 4008105666
   url: https://www.amazon.cn/
+  workEmail:
+    - digital-no-reply@amazon.co.jp
+    - store-news@amazon.co.jp
