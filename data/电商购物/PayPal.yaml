@@ -6,3 +6,5 @@ basic:
   url: https://www.paypal.com/
   workEmail:
     - service@intl.paypal.com
+    - service@paypal.com
+    - noreply@service.paypal.com
