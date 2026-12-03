@@ -1,6 +1,7 @@
 import { expect, test } from "bun:test";
 import { blockList } from "./const/block";
 import { DATA_DIR, listYamlPaths, readVCardData } from "./core/data";
+import { renderVCard } from "./core/vcard";
 import { isPhoneEntry } from "./const/schema";
 
 const yamlPaths = listYamlPaths();
@@ -73,6 +74,19 @@ test("Validation/no-duplicate-phones", async () => {
   }
 
   expect(duplicates).toEqual([]);
+});
+
+test("CardDAV/Grok Build retains the Cursor UID", async () => {
+  const path = `${DATA_DIR}/AI/Cursor.yaml`;
+  const standard = await renderVCard(path);
+  const carddav = await renderVCard(path, {
+    carddav: { revision: "2026-12-03T00:00:00.000Z" },
+  });
+
+  expect(standard).toMatch(/^ORG:Grok Build;*\r?$/m);
+  expect(standard).not.toMatch(/^UID:/m);
+  expect(carddav).toMatch(/^ORG:Grok Build;*\r?$/m);
+  expect(carddav).toMatch(/^UID:Cursor\r?$/m);
 });
 
 for (const yamlPath of yamlPaths) {
