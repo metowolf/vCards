@@ -28,6 +28,8 @@ export const schema = z.object({
   basic: z
     .object({
       organization: z.string(),
+      // 机构改名时保留原 CardDAV UID。
+      uid: z.string().min(1).optional(),
       cellPhone: z.array(z.union([phoneSchema, phoneEntrySchema])).optional(),
       url: z.url().optional(),
       workEmail: z.array(z.union([z.email(), emailEntrySchema])).optional(),
