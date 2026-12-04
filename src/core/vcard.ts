@@ -16,7 +16,8 @@ export const renderVCard = async (
   yamlPath: string,
   options: RenderOptions = {},
 ): Promise<string> => {
-  const { basic } = await readVCardData(yamlPath);
+  const data = await readVCardData(yamlPath);
+  const { uid, ...basic } = data.basic;
   const { carddav } = options;
 
   const labeledPhones = (basic.cellPhone ?? []).filter(isPhoneEntry);
@@ -36,8 +37,8 @@ export const renderVCard = async (
     setters[key] = value;
   }
 
-  if (carddav && !vcard.uid) {
-    vcard.uid = vcard.organization;
+  if (carddav) {
+    vcard.uid = uid ?? vcard.organization;
   }
 
   vcard.photo.embedFromFile(yamlPath.replace(/\.yaml$/, ".png"));
