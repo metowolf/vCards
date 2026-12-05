@@ -1,0 +1,11 @@
+basic:
+  organization: AcFun
+  cellPhone:
+    - number: 010-53952610
+      label: 公司电话
+  workEmail:
+    - email: ac-support@kuaishou.com
+      label: 商务合作
+    - email: ac-report@kuaishou.com
+      label: 隐私/投诉
+  url: https://www.acfun.cn/
