@@ -1,0 +1,8 @@
+basic:
+  organization: DeepSeek
+  workEmail:
+    - email: service@deepseek.com
+      label: 联系邮箱
+    - email: api-service@deepseek.com
+      label: 技术支持
+  url: https://www.deepseek.com/

@@ -1,0 +1,10 @@
+basic:
+  organization: Kimi
+  workEmail:
+    - email: support@moonshot.cn
+      label: 一般问题/账号申诉/投诉举报
+    - email: membership@moonshot.cn
+      label: 付费会员问题
+    - email: sales@moonshot.cn
+      label: 企业销售
+  url: https://www.kimi.com/

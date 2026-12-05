@@ -1,0 +1,9 @@
+basic:
+  organization: MiniMax
+  cellPhone:
+    - number: 400-820-8856
+      label: 官方电话
+  workEmail:
+    - email: api@minimax.io
+      label: 商务合作、开票、退款
+  url: https://www.minimax.cn/
