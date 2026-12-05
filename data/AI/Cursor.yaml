@@ -1,5 +1,6 @@
 basic:
-  organization: Cursor
+  organization: Grok Build
+  uid: Cursor
   workEmail:
     - team@mail.cursor.com
   url: https://cursor.com/
