@@ -1,0 +1,8 @@
+basic:
+  organization: 阶跃星辰
+  workEmail:
+    - email: platform@stepfun.com
+      label: 技术支持/企业对接
+    - email: feedback@stepchat.cn
+      label: 阶跃AI 隐私反馈
+  url: https://www.stepfun.com/

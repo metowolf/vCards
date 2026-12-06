@@ -1,0 +1,9 @@
+basic:
+  organization: 智谱 AI
+  cellPhone:
+    - number: 400-6883-991
+      label: 售前电话
+  workEmail:
+    - email: service@zhipuai.cn
+      label: 商务合作
+  url: https://www.zhipuai.cn/
