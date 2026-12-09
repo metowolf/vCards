@@ -1,0 +1,8 @@
+basic:
+  organization: 安徽农金
+  cellPhone:
+    - number: 96669
+      label: 安徽省内
+    - number: 055196669
+      label: 安徽省外
+  url: https://www.ahrcu.com/
