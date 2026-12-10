@@ -1,0 +1,8 @@
+basic:
+  organization: 海南农商银行
+  cellPhone:
+    - number: 96588
+      label: 客服热线
+  workEmail:
+    - 96588@hainanbank.com.cn
+  url: https://www.hainanbank.com.cn
