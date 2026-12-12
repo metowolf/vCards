@@ -3,8 +3,6 @@ basic:
   cellPhone:
     - number: 4000280226
       label: 亚太地区
-    - number: 0016503198930
-      label: 国际
   workEmail:
     - email: noreply@notify.cloudflare.com
       label: 通知
