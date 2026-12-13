@@ -1,7 +1,8 @@
 basic:
   organization: Cloudflare
   cellPhone:
-    - +16503198930
+    - number: 4000280226
+      label: 亚太地区
   workEmail:
     - email: noreply@notify.cloudflare.com
       label: 通知
