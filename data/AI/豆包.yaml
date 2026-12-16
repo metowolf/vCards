@@ -1,0 +1,9 @@
+basic:
+  organization: 豆包
+  cellPhone:
+    - number: 957126
+      label: 客服热线
+  workEmail:
+    - email: feedback@mail.doubao.com
+      label: 反馈邮箱
+  url: https://www.doubao.com/

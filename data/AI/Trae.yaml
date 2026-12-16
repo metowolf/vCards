@@ -1,0 +1,9 @@
+basic:
+  organization: Trae
+  cellPhone:
+    - number: 400-034-7888
+      label: 企业版采购咨询（转 1）
+  workEmail:
+    - email: feedback@mail.trae.cn
+      label: 合作咨询
+  url: https://www.trae.cn/
