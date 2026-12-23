@@ -3,4 +3,7 @@ basic:
   cellPhone:
     - 021-60876100
     - 4001782233
+  workEmail:
+    - email: verify@service.bilibili.com
+      label: 安全中心
   url: https://www.bilibili.com/
