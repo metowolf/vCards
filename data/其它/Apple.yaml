@@ -2,9 +2,8 @@ basic:
   organization: Apple
   cellPhone:
     - 400-666-8800
-    - 400-627-2273
-    - 400-619-8141
-    - 02161791000
+    - number: 400-619-8141
+      label: 无障碍支持服务
   workEmail:
     - email: noreply@email.apple.com
       label: 通知
