@@ -6,6 +6,8 @@ basic:
     - number: 10016
       label: 营销专线
     - 10018
+    - number: 1001229
+      label: 意见收集
     - number: 101906
       label: 沃助理
     - number: 10655152
