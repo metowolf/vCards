@@ -1,0 +1,8 @@
+basic:
+  organization: 小红书
+  cellPhone:
+    - number: 95013888
+      label: 服务热线（含算法专线）
+    - number: 021-64224530
+      label: 客服
+  url: https://www.xiaohongshu.com/
