@@ -1,5 +1,7 @@
 basic:
-  organization: 全国统一金融消费投诉热线
+  organization: 中国人民银行咨询服务热线
+  uid: 全国统一金融消费投诉热线
   cellPhone:
-    - 12363
+    - number: 12363
+      label: 业务咨询、非银行支付机构和征信机构投诉
   url: https://www.pbc.gov.cn/
